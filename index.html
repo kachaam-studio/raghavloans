@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raghavloans - Best Loan Services & High-Payout DSA Franchise</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Custom ranges stylings for premium design */
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #10b981;
+            cursor: pointer;
+            transition: transform 0.1s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.25);
+        }
+        input[type="range"]::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #10b981;
+            cursor: pointer;
+            border: none;
+            transition: transform 0.1s ease;
+        }
+        input[type="range"]::-moz-range-thumb:hover {
+            transform: scale(1.25);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans selection:bg-emerald-100 selection:text-emerald-900 overflow-x-hidden bg-slate-50 antialiased text-slate-800">
+
+    <!-- Premium Light Header -->
+    <header id="main-nav" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 text-slate-900 shadow-sm shadow-slate-100/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo -->
+            <a href="#hero" class="flex items-center gap-2 group hover:no-underline declaration-transparent">
+                <div class="p-2 bg-emerald-500 rounded-lg group-hover:scale-105 transition-transform duration-300 shadow-md shadow-emerald-500/20 text-slate-950">
+                    <i data-lucide="trending-up" class="h-6 w-6"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight text-slate-900 font-display">
+                    Raghav<span class="text-emerald-600">loans</span>
+                </span>
+            </a>
+
+            <!-- Nav items -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold">
+                <a href="#services" class="text-slate-600 hover:text-emerald-600 hover:no-underline transition-colors py-2">Our Loans</a>
+                <a href="#dsa-benefits" class="text-slate-600 hover:text-emerald-600 hover:no-underline transition-colors py-2">DSA Partnership</a>
+                <a href="#calculators" class="text-slate-600 hover:text-emerald-600 hover:no-underline transition-colors py-2">Earnings & EMI Calc</a>
+                <a href="#transparency" class="text-slate-600 hover:text-emerald-600 hover:no-underline transition-colors py-2">Transparency</a>
+                <a href="#faq" class="text-slate-600 hover:text-emerald-600 hover:no-underline transition-colors py-2">FAQs</a>
+            </nav>
+
+            <!-- CTA header button -->
+            <div class="hidden lg:flex items-center gap-4">
+                <span class="text-emerald-800 text-xs font-mono font-bold flex items-center gap-1.5 border border-emerald-200 px-3 py-1.5 rounded-full bg-emerald-50/60">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse font-bold"></span>
+                    PAN INDIA DIRECT DISBURSAL
+                </span>
+                <a href="#form-section" class="px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white hover:no-underline font-semibold text-sm transition-all shadow-md shadow-emerald-600/10 hover:shadow-emerald-600/20">
+                    Get Started Now
+                </a>
+            </div>
+
+            <!-- Mobile menu trigger -->
+            <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors">
+                <i data-lucide="menu" id="menu-icon-open" class="h-6 w-6"></i>
+                <i data-lucide="x" id="menu-icon-close" class="h-6 w-6 hidden"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-nav-panel" class="lg:hidden bg-white border-t border-slate-200 px-6 py-6 space-y-4 shadow-xl hidden">
+            <a href="#services" onclick="toggleMobileMenu()" class="block text-slate-700 hover:text-emerald-600 text-base font-semibold py-1.5 hover:no-underline">Our Loans</a>
+            <a href="#dsa-benefits" onclick="toggleMobileMenu()" class="block text-slate-750 hover:text-emerald-600 text-base font-semibold py-1.5 hover:no-underline">DSA Partnership</a>
+            <a href="#calculators" onclick="toggleMobileMenu()" class="block text-slate-755 hover:text-emerald-600 text-base font-semibold py-1.5 hover:no-underline">Earnings & EMI Calc</a>
+            <a href="#transparency" onclick="toggleMobileMenu()" class="block text-slate-760 hover:text-emerald-600 text-base font-semibold py-1.5 hover:no-underline">Transparency</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block text-slate-765 hover:text-emerald-600 text-base font-semibold py-1.5 hover:no-underline">FAQs</a>
+            
+            <div class="pt-4 border-t border-slate-200 flex flex-col gap-3">
+                <div class="text-emerald-800 text-xs font-mono py-1 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    Active Pan-India Program
+                </div>
+                <a href="#form-section" onclick="toggleMobileMenu()" class="w-full text-center px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm hover:no-underline">
+                    Join Partner Network
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Premium Light Theme Hero Section -->
+    <section id="hero" class="relative bg-gradient-to-br from-slate-50 via-white to-emerald-50/40 text-slate-800 pt-12 pb-20 md:py-24 overflow-hidden border-b border-slate-200">
+        
+        <!-- Soft atmospheric glow patterns -->
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-slate-50/80 pointer-events-none"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-emerald-200/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-blue-100/20 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Left Column: Premium Text & Image -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-mono font-bold tracking-wider bg-emerald-100 text-emerald-800 uppercase border border-emerald-200">
+                        <i data-lucide="award" class="h-3.5 w-3.5 text-emerald-700"></i> Authorized Pan-India Loan DSA Network
+                    </span>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none text-slate-900 font-display">
+                        Best Loan Services & High-Payout <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600 font-bold">DSA Franchise</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed">
+                        Whether you need a Personal or Business loan at direct RBI-authorized rates, or want to start your own high-yielding loan referral franchise with 50+ tier-1 partner banks, Raghavloans delivers fully transparent disbursals.
+                    </p>
+
+                    <!-- Dynamic feature checklist with modern checks -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2 max-w-lg">
+                        <div class="flex items-center gap-2.5 text-slate-700">
+                            <div class="p-1 bg-emerald-100 rounded-full text-emerald-700">
+                                <i data-lucide="check" class="h-4 w-4"></i>
+                            </div>
+                            <span class="text-sm font-semibold">Direct commissions up to 4%</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-slate-700">
+                            <div class="p-1 bg-emerald-100 rounded-full text-emerald-700">
+                                <i data-lucide="check" class="h-4 w-4"></i>
+                            </div>
+                            <span class="text-sm font-semibold">50+ Top Tier-1 Bank partners</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-slate-700">
+                            <div class="p-1 bg-emerald-100 rounded-full text-emerald-700">
+                                <i data-lucide="check" class="h-4 w-4"></i>
+                            </div>
+                            <span class="text-sm font-semibold">Collateral-free Business Loans</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-slate-700">
+                            <div class="p-1 bg-emerald-100 rounded-full text-emerald-700">
+                                <i data-lucide="check" class="h-4 w-4"></i>
+                            </div>
+                            <span class="text-sm font-semibold">No onboarding charges or fees</span>
+                        </div>
+                    </div>
+
+                    <!-- Cohesive image insert showing premium Indian consulting scenario -->
+                    <div class="relative rounded-2xl overflow-hidden aspect-[21/9] border border-slate-200 shadow-lg mt-6 bg-slate-100 min-h-[160px]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=1200" 
+                            alt="Indian Financial Consulting Team and Partners" 
+                            class="absolute inset-0 w-full h-full object-cover filter brightness-95"
+                            referrerpolicy="no-referrer"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/40 via-transparent to-transparent flex items-end p-4">
+                            <div class="text-white text-xs font-mono font-bold tracking-wider bg-slate-900/80 px-3 py-1.5 rounded-lg">
+                                OFFICIAL RAGHAVLOANS FRANCHISE SERVICES
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core metrics bar and trust layout -->
+                    <div class="pt-6 flex flex-wrap items-center gap-8 border-t border-slate-200">
+                        <div>
+                            <div class="text-3xl font-black text-emerald-700 font-display">50+</div>
+                            <div class="text-[10px] text-slate-500 uppercase font-mono tracking-widest mt-1">Tier-1 Institutional Backers</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-black text-slate-950 font-display">10,000+</div>
+                            <div class="text-[10px] text-slate-500 uppercase font-mono tracking-widest mt-1">Onboarded DSA Agents</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-black text-slate-950 font-display">₹1,500Cr+</div>
+                            <div class="text-[10px] text-slate-500 uppercase font-mono tracking-widest mt-1">Loans Disbursed</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: High-Performance Intake Form adjusted for Light Theme -->
+                <div id="form-section" class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-2xl shadow-slate-200 overflow-hidden">
+                        
+                        <!-- Form Navigation Headers with Light Accents -->
+                        <div class="flex border-b border-slate-200 bg-slate-50">
+                            <button id="btn-tab-loan" onclick="setActiveFormTab('loan')" class="flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-emerald-700 bg-white shadow-xs font-bold">
+                                🚀 Need A Loan
+                                <div id="underline-tab-loan" class="absolute bottom-0 left-0 right-0 h-0.5 bg-emerald-600"></div>
+                            </button>
+                            <button id="btn-tab-dsa" onclick="setActiveFormTab('dsa')" class="flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-slate-500 hover:text-slate-800">
+                                💼 Start DSA Program
+                                <div id="underline-tab-dsa" class="absolute bottom-0 left-0 right-0 h-0.5 bg-emerald-600 hidden"></div>
+                            </button>
+                        </div>
+
+                        <div class="p-6 sm:p-8 space-y-4">
+                            
+                            <!-- NEED A LOAN FORM PANEL -->
+                            <form id="loan-form" onsubmit="handleLoanSubmit(event)" class="space-y-4">
+                                <h3 class="text-lg font-bold text-slate-900 mb-1">Check Eligibility Instantly</h3>
+                                
+                                <div>
+                                    <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Select Loan Service</label>
+                                    <select id="loan-type" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                        <option value="Personal Loan">Personal Loan (Starting 10.49%)</option>
+                                        <option value="Business Loan">Business Loan (Collateral-Free)</option>
+                                        <option value="Loan Against Property">Loan Against Property (LAP)</option>
+                                        <option value="Car & Used Car Loan">Car & Used Car Loan</option>
+                                    </select>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Your Full Name</label>
+                                        <input type="text" id="loan-name" required placeholder="e.g. Raghav Sharma" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Mobile Number</label>
+                                        <input type="tel" id="loan-phone" required placeholder="10-digit number" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Email Address</label>
+                                        <input type="email" id="loan-email" placeholder="name@domain.com" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">City</label>
+                                        <input type="text" id="loan-city" required placeholder="e.g. Pune" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                </div>
+
+                                <div class="pt-2">
+                                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-lg transition-all shadow-lg hover:shadow-emerald-600/20 text-sm flex items-center justify-center gap-2 cursor-pointer border-none font-sans">
+                                        Check Free Eligibility <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                                    </button>
+                                </div>
+                                
+                                <p class="text-[10px] text-center text-slate-500 leading-normal font-medium">
+                                    By clicking, you authorize Raghavloans to fetch your credit records and match with 50+ banking partners. No physical visit needed.
+                                </p>
+                            </form>
+
+                            <!-- LOAN SUCCESS PANEL -->
+                            <div id="loan-success-box" class="text-center py-4 space-y-4 hidden animate-fade-in">
+                                <div class="inline-flex items-center justify-center p-3.5 bg-emerald-50 rounded-full text-emerald-600 border border-emerald-100 mb-2">
+                                    <i data-lucide="check" class="h-8 w-8"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-slate-900 font-display">Application Pre-Approved!</h3>
+                                
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-left space-y-2 font-mono text-xs text-slate-700">
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Applicant:</span>
+                                        <span id="res-loan-name" class="text-slate-900 font-bold">-</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Service selected:</span>
+                                        <span id="res-loan-type" class="text-emerald-700 font-bold">-</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">City node:</span>
+                                        <span id="res-loan-city" class="text-slate-900">-</span>
+                                    </div>
+                                    <div class="flex justify-between border-t border-slate-200 pt-2 mt-2">
+                                        <span class="text-slate-500 font-bold">Verification route:</span>
+                                        <span class="text-emerald-700 font-bold">100% Digital KYC</span>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Thank you, <span id="res-loan-name-bold" class="text-slate-900 font-bold">-</span>. A Raghavloans relationship manager will call you shortly at <span id="res-loan-phone" class="text-emerald-700 font-semibold">-</span> to request standard digital documents.
+                                </p>
+                                <button onclick="resetForms()" class="text-emerald-600 hover:text-emerald-500 text-xs font-mono font-bold underline uppercase tracking-wider bg-transparent border-none cursor-pointer mt-2">
+                                    Submit Another Query
+                                </button>
+                            </div>
+
+                            <!-- START DSA PROGRAM FORM PANEL -->
+                            <form id="dsa-form" onsubmit="handleDsaSubmit(event)" class="space-y-4 hidden">
+                                <h3 class="text-lg font-bold text-slate-900 mb-1">Start Pan India Loan DSA</h3>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                    Join over 10,000+ top financial partners. No security deposit or initial franchise capital needed.
+                                </p>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Your Full Name</label>
+                                        <input type="text" id="dsa-name" required placeholder="e.g. Anil Kumar" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Mobile Number</label>
+                                        <input type="tel" id="dsa-phone" required placeholder="10-digit number" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">State</label>
+                                        <select id="dsa-state" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                            <option value="Maharashtra">Maharashtra</option>
+                                            <option value="Delhi">Delhi</option>
+                                            <option value="Karnataka">Karnataka</option>
+                                            <option value="Gujarat">Gujarat</option>
+                                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                            <option value="Rajasthan">Rajasthan</option>
+                                            <option value="Tamil Nadu">Tamil Nadu</option>
+                                            <option value="Haryana">Haryana</option>
+                                            <option value=" West Bengal">West Bengal</option>
+                                            <option value="Other">Other State</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">City</label>
+                                        <input type="text" id="dsa-city" required placeholder="City of operations" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="block text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 mb-1.5">Prior DSA Experience</label>
+                                    <select id="dsa-experience" class="w-full bg-slate-50 text-slate-800 text-sm rounded-lg border border-slate-200 px-3.5 py-3 outline-none focus:border-emerald-500 focus:bg-white transition-all font-medium">
+                                        <option value="None">No prior experience (We will provide full training)</option>
+                                        <option value="Limited">1 - 2 Years (Active Sub-DSA / Individual Partner)</option>
+                                        <option value="Professional">3+ Years (Direct Bank DSA Franchise holder)</option>
+                                    </select>
+                                </div>
+
+                                <div class="pt-2">
+                                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-lg transition-all shadow-lg hover:shadow-emerald-600/20 text-sm flex items-center justify-center gap-2 cursor-pointer border-none font-sans">
+                                        Get Free DSA Franchise Code <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- DSA SUCCESS PANEL -->
+                            <div id="dsa-success-box" class="text-center py-4 space-y-4 hidden animate-fade-in">
+                                <div class="inline-flex items-center justify-center p-3 w-14 h-14 bg-emerald-50 rounded-full text-emerald-600 border border-emerald-100 mb-1">
+                                    <i data-lucide="user-check" class="h-6 w-6 text-emerald-600"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-slate-900 font-display">Franchise Account Provisioned!</h3>
+                                
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 text-left space-y-2 text-xs text-slate-700">
+                                    <div class="flex justify-between items-center bg-white p-2.5 rounded border border-slate-200 shadow-sm">
+                                        <span class="text-slate-500 font-mono text-[10px] font-bold">PROVISIONAL FRANCHISE CODE:</span>
+                                        <span id="res-dsa-agent-id" class="text-emerald-700 font-mono font-bold tracking-wider">-</span>
+                                    </div>
+                                    <div class="flex justify-between pt-1">
+                                        <span class="text-slate-500">DSA Registered Name:</span>
+                                        <span id="res-dsa-name" class="text-slate-900 font-semibold">-</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Location node:</span>
+                                        <span id="res-dsa-city-state" class="text-slate-900">-</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="text-slate-500">Starting Slab Bracket:</span>
+                                        <span class="text-amber-700 font-bold">Tier-1 Elite (Up to 3.8%)</span>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Excellent choice, <span id="res-dsa-name-bold" class="text-slate-900 font-bold">-</span>. A Raghavloans channel manager will call you at <span id="res-dsa-phone" class="text-emerald-700 font-semibold">-</span> in the next 15 minutes to initiate document checks.
+                                </p>
+                                <button onclick="resetForms()" class="text-emerald-600 hover:text-emerald-500 text-xs font-mono font-bold underline uppercase tracking-wider bg-transparent border-none cursor-pointer mt-2">
+                                    Update Partner Profile
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Bar - Premium Neutral Light -->
+    <section class="bg-slate-100/80 py-6 border-b border-slate-200 text-slate-600 text-center relative z-10">
+        <div class="max-w-7xl mx-auto px-4 divide-y divide-slate-200 md:divide-y-0 md:flex flex-wrap items-center justify-around gap-4 text-[11px] font-mono font-bold uppercase tracking-widest leading-none">
+            <div class="py-2.5 flex items-center justify-center gap-2">
+                <i data-lucide="shield-check" class="h-4.5 w-4.5 text-emerald-600"></i>
+                RBI REGULATED NBFC CONTRACTS
+            </div>
+            <div class="py-2.5 flex items-center justify-center gap-2">
+                <i data-lucide="coins" class="h-4.5 w-4.5 text-emerald-600"></i>
+                HIGHEST COMMISSION PAYOUT SLABS
+            </div>
+            <div class="py-2.5 flex items-center justify-center gap-2">
+                <i data-lucide="check" class="h-4.5 w-4.5 text-emerald-600"></i>
+                100% PAPERLESS KYC PROCESSING
+            </div>
+        </div>
+    </section>
+
+    <!-- Loan Services Suite Section - Enhanced with Images -->
+    <section id="services" class="py-20 bg-white text-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Headline -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full">
+                    Financial Suite
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-display">
+                    Our High-Funding Loan Portfolio
+                </h2>
+                <p class="text-base text-slate-600 leading-relaxed">
+                    Fast, paperless, and designed for optimal payout speeds. Whether you are applying directly or as an authorized DSA agent, Raghavloans offers customized credit options.
+                </p>
+            </div>
+
+            <!-- Cards grid with beautiful actual loan contextual images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Card 1 - Personal Loan -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-500/30 transition-all duration-300 flex flex-col justify-between group overflow-hidden">
+                    <div>
+                        <div class="relative h-44 overflow-hidden bg-slate-100 border-b border-slate-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=400" 
+                                alt="Salaried professional financial plan" 
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                referrerpolicy="no-referrer"
+                            />
+                            <div class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-mono font-bold px-2 py-1 rounded">
+                                RATES: 10.49% P.A.
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600">
+                                <i data-lucide="coins" class="h-5 w-5"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 font-display">Personal Loan</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Flexible unsecured personal finance with tenure starting up to 60 months. Best suited for urgent salary shortfall, medical expenses, or weddings.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-4 border-t border-slate-100 flex justify-between items-center text-[10px] font-mono font-bold tracking-wider">
+                        <span class="text-slate-400">RATES STARTING AT</span>
+                        <span class="text-emerald-700 font-bold">10.49%</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Business Loan -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-500/30 transition-all duration-300 flex flex-col justify-between group overflow-hidden">
+                    <div>
+                        <div class="relative h-44 overflow-hidden bg-slate-100 border-b border-slate-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=400" 
+                                alt="SME local industry worker" 
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                referrerpolicy="no-referrer"
+                            />
+                            <div class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-mono font-bold px-2 py-1 rounded">
+                                LIMIT: ₹50 LAKHS
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
+                                <i data-lucide="building" class="h-5 w-5"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 font-display">Business Loan</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Collateral-free business capital up to ₹50 Lakhs for SME business expansion, inventory orders, billing cycle, or warehouse purchase.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-4 border-t border-slate-100 flex justify-between items-center text-[10px] font-mono font-bold tracking-wider">
+                        <span class="text-slate-400">UNSECURED LIMIT</span>
+                        <span class="text-blue-750 font-bold font-bold">UP TO 50L</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Loan Against Property -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-500/30 transition-all duration-300 flex flex-col justify-between group overflow-hidden">
+                    <div>
+                        <div class="relative h-44 overflow-hidden bg-slate-100 border-b border-slate-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=400" 
+                                alt="Luxury Indian property architecture" 
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                referrerpolicy="no-referrer"
+                            />
+                            <div class="absolute top-3 left-3 bg-amber-600 text-white text-[10px] font-mono font-bold px-2 py-1 rounded">
+                                TENURE: 15 YEARS
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center text-amber-600">
+                                <i data-lucide="file-text" class="h-5 w-5"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 font-display">Loan Against Property</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Extract deep liquid capital up to 75% of your commercial or residential property value. Extremely fast physical verify systems.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-4 border-t border-slate-100 flex justify-between items-center text-[10px] font-mono font-bold tracking-wider">
+                        <span class="text-slate-400">TENURE RANGE</span>
+                        <span class="text-amber-700 font-bold">UP TO 15 YRS</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Car Loan -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-500/30 transition-all duration-300 flex flex-col justify-between group overflow-hidden">
+                    <div>
+                        <div class="relative h-44 overflow-hidden bg-slate-100 border-b border-slate-100">
+                            <img 
+                                src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80&w=400" 
+                                alt="Modern car interior" 
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                referrerpolicy="no-referrer"
+                            />
+                            <div class="absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-mono font-bold px-2 py-1 rounded">
+                                VALUATION: 100%
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-teal-50 flex items-center justify-center text-teal-600">
+                                <i data-lucide="smartphone" class="h-5 w-5"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 font-display">Car & Used Car Loan</h3>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Swift purchase packages for high-performance sedans, SUVs, or certified second-hand pre-owned cars at minimal downpayments.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="px-6 pb-6 pt-4 border-t border-slate-100 flex justify-between items-center text-[10px] font-mono font-bold tracking-wider">
+                        <span class="text-slate-400">FUNDING DEPTH</span>
+                        <span class="text-teal-700 font-bold font-bold">100% VALUATION</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- The Raghavloans DSA Proposition - Structured Light Theme -->
+    <section id="dsa-benefits" class="py-20 bg-slate-100/50 text-slate-900 border-y border-slate-200 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left section: Text copy -->
+                <div class="space-y-6">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold tracking-wider bg-emerald-100 text-emerald-800 uppercase border border-emerald-200">
+                        ⭐ Partner Economics
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight font-display">
+                        Want to Start Pan-India Loan DSA Partner Portal at Low Investment?
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        PaisaPaid started a revolution in loan commission networks, and <strong>Raghavloans</strong> carries the legacy as India's premier authorized DSA franchise network. We empower you to act as a direct channel partner, building a network of sub-agents under you.
+                    </p>
+
+                    <!-- Grid highlights -->
+                    <div class="space-y-5">
+                        
+                        <div class="flex gap-4">
+                            <div class="p-2.5 bg-white rounded-xl flex-shrink-0 text-emerald-700 border border-slate-200 shadow-xs h-12 w-12 flex items-center justify-center">
+                                <i data-lucide="percent" class="h-6 w-6 text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-md font-bold text-slate-900">Unbeatable Commission Slabs</h3>
+                                <p class="text-xs text-slate-605 pt-1">Receive direct banking disbursements ranging up to 4% commission based on disbursal categories. Higher volume triggers tier elevations.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="p-2.5 bg-white rounded-xl flex-shrink-0 text-emerald-700 border border-slate-200 shadow-xs h-12 w-12 flex items-center justify-center">
+                                <i data-lucide="users" class="h-6 w-6 text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-md font-bold text-slate-900">Sub-DSA Agent Structure</h3>
+                                <p class="text-xs text-slate-605 pt-1">Build and monitor sub-DSA portals. Give custom commissions to your local ground support while keeping royalty overflows.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="p-2.5 bg-white rounded-xl flex-shrink-0 text-emerald-700 border border-slate-200 shadow-xs h-12 w-12 flex items-center justify-center">
+                                <i data-lucide="file-spreadsheet" class="h-6 w-6 text-emerald-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-md font-bold text-slate-900">Comprehensive Marketing Suite</h3>
+                                <p class="text-xs text-slate-605 pt-1">Get customized PDF brochures representing your Raghavloans channel credentials, daily digital image assets and training Zoom channels.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="#form-section" class="inline-flex items-center gap-2 text-sm font-bold text-emerald-700 hover:text-emerald-600 transition-colors hover:no-underline">
+                            Onboard online in 5 minutes <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right section: visual graphic split detailing partners + commission card -->
+                <div class="space-y-6">
+                    <!-- Added successful Indian DSA agent collaborative visual -->
+                    <div class="relative rounded-2xl overflow-hidden shadow-lg aspect-video max-h-60 border border-slate-200 bg-slate-100">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=800" 
+                            alt="Confident successful Indian DSA partners with tablet" 
+                            class="absolute inset-0 w-full h-full object-cover"
+                            referrerpolicy="no-referrer"
+                        />
+                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/90 via-slate-900/45 to-transparent p-4">
+                            <span class="text-white text-xs font-mono font-bold tracking-wider">COLLABORATING DSA REGIONAL CHAMPIONS</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6 shadow-sm">
+                        <h3 class="text-lg font-bold tracking-tight text-slate-900 flex items-center gap-2 font-display">
+                            <i data-lucide="badge-percent" class="h-5 w-5 text-emerald-600"></i> Authorized Commission Slabs
+                        </h3>
+
+                        <div class="space-y-3 font-mono text-xs text-slate-800">
+                            
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 flex items-center justify-between shadow-xs">
+                                <div class="space-y-0.5 font-sans">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">PRODUCT CATEGORY</span>
+                                    <span class="text-slate-900 font-bold text-sm">Personal Loan Referrals</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">DIRECT PAYOUT COMM.</span>
+                                    <span class="text-emerald-700 font-bold font-sans text-base">2.2% - 3.5%</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 flex items-center justify-between shadow-xs">
+                                <div class="space-y-0.5 font-sans">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">PRODUCT CATEGORY</span>
+                                    <span class="text-slate-900 font-bold text-sm">Business Loan Volume</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">DIRECT PAYOUT COMM.</span>
+                                    <span class="text-emerald-700 font-bold font-sans text-base">2.8% - 4.0%</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 flex items-center justify-between shadow-xs">
+                                <div class="space-y-0.5 font-sans">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">PRODUCT CATEGORY</span>
+                                    <span class="text-slate-900 font-bold text-sm">Loan Against Property (LAP)</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-slate-500 block text-[9px] font-mono font-bold">DIRECT PAYOUT COMM.</span>
+                                    <span class="text-emerald-700 font-bold font-sans text-base">1.5% - 2.5%</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="bg-emerald-50 rounded-xl p-4 border border-emerald-100 text-xs text-slate-700 leading-relaxed flex items-start gap-3 shadow-xs">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-emerald-600 flex-shrink-0 mt-0.5"></i>
+                            <span>
+                                <strong>Automated Payout Tracker:</strong> All commission approvals are processed and visible in real-time in your partner app. Raghavloans pays on the 10th of every month directly to your GST/saving bank accounts.
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Estimator / Calculators Suite in Light Theme -->
+    <section id="calculators" class="py-20 bg-slate-50 text-slate-900 relative border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full">
+                    Live Calculators
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-display">
+                    Assess Your Options Instantly
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Calculate either your prospective monthly loan EMI schedule or your potential commission earnings as an authorized Raghavloans direct selling franchise.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+                
+                <!-- Calculator Left: EMI Calculator -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-6 shadow-md hover:shadow-lg transition-all">
+                    <div class="flex items-center gap-2 mb-2">
+                        <i data-lucide="calculator" class="h-5 w-5 text-emerald-600 animate-pulse"></i>
+                        <h3 class="text-lg sm:text-xl font-extrabold text-slate-950 font-display">Loan EMI Estimator</h3>
+                    </div>
+
+                    <!-- Slider 1: Amount -->
+                    <div class="space-y-2.5">
+                        <div class="flex justify-between text-xs font-mono font-bold">
+                            <span class="text-slate-500">LOAN PRINCIPAL</span>
+                            <span id="label-calc-amount" class="text-emerald-700 font-bold">₹10,000,000</span>
+                        </div>
+                        <input 
+                            type="range" 
+                            id="slide-calc-amount"
+                            min="100000" 
+                            max="5000000" 
+                            step="50000"
+                            value="1000000"
+                            oninput="updateEmiCalculator()"
+                            class="w-full accent-emerald-600 cursor-pointer h-1.5 bg-slate-200 rounded-lg appearance-none"
+                        >
+                        <div class="flex justify-between text-[10px] text-slate-400 font-mono">
+                            <span>₹1 Lakh</span>
+                            <span>₹50 Lakhs</span>
+                        </div>
+                    </div>
+
+                    <!-- Slider 2: Interest Rate -->
+                    <div class="space-y-2.5">
+                        <div class="flex justify-between text-xs font-mono font-bold">
+                            <span class="text-slate-500">INTEREST RATE (% P.A.)</span>
+                            <span id="label-calc-rate" class="text-emerald-700 font-bold">10.5%</span>
+                        </div>
+                        <input 
+                            type="range" 
+                            id="slide-calc-rate"
+                            min="8.5" 
+                            max="18" 
+                            step="0.1"
+                            value="10.5"
+                            oninput="updateEmiCalculator()"
+                            class="w-full accent-emerald-600 cursor-pointer h-1.5 bg-slate-200 rounded-lg appearance-none"
+                        >
+                        <div class="flex justify-between text-[10px] text-slate-400 font-mono">
+                            <span>8.5% (Sovereign Backed)</span>
+                            <span>18.0% (Unsecured Limit)</span>
+                        </div>
+                    </div>
+
+                    <!-- Slider 3: Tenure -->
+                    <div class="space-y-2.5">
+                        <div class="flex justify-between text-xs font-mono font-bold">
+                            <span class="text-slate-500">LOAN TENURE (YEARS)</span>
+                            <span id="label-calc-tenure" class="text-emerald-700 font-bold">5 Years</span>
+                        </div>
+                        <input 
+                            type="range" 
+                            id="slide-calc-tenure"
+                            min="1" 
+                            max="15" 
+                            step="1"
+                            value="5"
+                            oninput="updateEmiCalculator()"
+                            class="w-full accent-emerald-600 cursor-pointer h-1.5 bg-slate-200 rounded-lg appearance-none"
+                        >
+                        <div class="flex justify-between text-[10px] text-slate-400 font-mono">
+                            <span>1 Year</span>
+                            <span>15 Years</span>
+                        </div>
+                    </div>
+
+                    <!-- Output Results Box in Light Theme -->
+                    <div class="bg-emerald-50/60 p-5 rounded-xl border border-emerald-100 grid grid-cols-3 gap-2 text-center shadow-xs">
+                        <div class="space-y-1">
+                            <span class="text-[9px] text-slate-500 font-mono block uppercase font-bold tracking-wide">MONTHLY EMI</span>
+                            <span id="out-monthly-emi" class="text-emerald-800 text-sm sm:text-lg font-black font-display">₹21,494</span>
+                        </div>
+                        <div class="space-y-1 border-x border-emerald-100">
+                            <span class="text-[9px] text-slate-500 font-mono block uppercase font-bold tracking-wide">INTEREST COST</span>
+                            <span id="out-interest-cost" class="text-amber-700 text-xs sm:text-base font-black font-display">₹2,89,634</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] text-slate-500 font-mono block uppercase font-bold tracking-wide">TOTAL REPAYABLE</span>
+                            <span id="out-total-payable" class="text-emerald-950 text-xs sm:text-base font-black font-display">₹12,89,634</span>
+                        </div>
+                    </div>
+
+                    <div class="text-[11px] text-slate-500 leading-normal text-center font-mono font-semibold">
+                        Rates depend on parameters set by partner Banks. Apply above to lock final custom quotes!
+                    </div>
+                </div>
+
+                <!-- Calculator Right: DSA Profit Calculator adjusted for Light Theme -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-6 shadow-md hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <i data-lucide="hand-coins" class="h-5 w-5 text-emerald-600 animate-pulse"></i>
+                            <h3 class="text-lg sm:text-xl font-extrabold text-slate-950 font-display">Partner Earnings Potential</h3>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-6">
+                            Estimate your franchise earnings as a Raghavloans authorized channel partner, based on standard regional payouts slabs.
+                        </p>
+
+                        <!-- Slider for monthly expected disbursals -->
+                        <div class="space-y-4">
+                            <div class="flex justify-between text-xs font-mono font-bold">
+                                <span class="text-slate-500">EXPECTED MONTHLY DISBURSAL VOLUME</span>
+                                <span id="label-dsa-volume" class="text-emerald-700 font-bold">₹25.0 Lakhs</span>
+                            </div>
+                            <input 
+                                type="range" 
+                                id="slide-dsa-volume"
+                                min="500000" 
+                                max="30000000" 
+                                step="500000"
+                                value="2500000"
+                                oninput="updateDsaCalculator()"
+                                class="w-full accent-emerald-600 cursor-pointer h-1.5 bg-slate-200 rounded-lg appearance-none"
+                            >
+                            <div class="flex justify-between text-[10px] text-slate-400 font-mono">
+                                <span>₹5 Lakhs</span>
+                                <span>₹3 Crores</span>
+                            </div>
+                        </div>
+
+                        <!-- Earnings Projection in Light Theme -->
+                        <div class="mt-8 grid grid-cols-2 gap-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-1 text-center font-mono text-xs text-slate-700">
+                                <span class="text-[9px] text-slate-500 block uppercase font-bold tracking-wide">BLENDED COMM. %</span>
+                                <span class="text-slate-850 font-bold font-sans text-sm sm:text-base">~ 2.8% Commission</span>
+                            </div>
+                            <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100 space-y-1 text-center shadow-xs font-mono text-xs">
+                                <span class="text-[9px] text-slate-550 block uppercase font-bold tracking-wide text-emerald-800">ESTIMATED PAYOUT ON 10th</span>
+                                <span id="out-dsa-earnings" class="text-emerald-700 font-black font-sans text-sm sm:text-xl block">₹70,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Added a beautiful small image for the DSA partner earnings background -->
+                    <div class="mt-6 flex flex-col sm:flex-row gap-4 items-center bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <div class="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-slate-200 relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=200" 
+                                alt="Happy merchant counting funds" 
+                                class="absolute inset-0 w-full h-full object-cover"
+                                referrerpolicy="no-referrer"
+                            />
+                        </div>
+                        <div class="text-xs text-slate-600 leading-normal">
+                            🚀 <strong>Elite Tier Trigger:</strong> Partners doing over ₹1 Crore monthly disbursals bypass standard limits and qualify directly for the custom **Titan Slab** with instant payouts.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency Section - Solid Light Styling -->
+    <section id="transparency" class="py-20 bg-white text-slate-800 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Headline -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full">
+                    Core Principles
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight font-display">
+                    A Legacy of Complete Transparency
+                </h2>
+                <p class="text-base text-slate-600 leading-relaxed">
+                    Adapted from the high-transparency principles of PaisaPaid, Raghavloans believes in absolute clarity across the loan and partner supply hierarchy.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200/80 flex flex-col gap-4 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-700 font-extrabold">
+                        <i data-lucide="check" class="h-5 w-5 stroke-[3px]"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 font-display">Zero Under-The-Table Charges</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed font-semibold">
+                        Whether you seek personal or business credit, you see exactly what you pay in interest rates, handling charges, and processing fees. No forced auxiliary insurances or surprise service costs.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200/80 flex flex-col gap-4 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-700 font-extrabold">
+                        <i data-lucide="check" class="h-5 w-5 stroke-[3px]"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 font-display">Direct NBFC-Bank Contracts</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed font-semibold">
+                        Your loan contract is directly formed with respective elite lenders (like SBI, Axis, L&T Finance or Kotak). Raghavloans does not interfere with the credit agreement, assuring top institutional safety.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200/80 flex flex-col gap-4 shadow-sm hover:shadow-md transition-all">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-700 font-extrabold">
+                        <i data-lucide="check" class="h-5 w-5 stroke-[3px]"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 font-display">Transparent Sub-DSA Ledger</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed font-semibold">
+                        If you manage multiple sub-agents beneath your Raghavloans franchise code, our platform displays exactly what commission portion is credited to your team and what flows to your master ledger. Complete integrity.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Dynamic Accordion FAQs Section -->
+    <section id="faq" class="py-20 bg-slate-50 text-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            
+            <!-- Header -->
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-xs font-mono font-bold tracking-widest text-emerald-600 uppercase bg-emerald-50 px-3 py-1 rounded-full">
+                    Have Questions?
+                </span>
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight font-display">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Everything you need to know about loan applications, DSA franchisee credentials, and payment cycles.
+                </p>
+            </div>
+
+            <!-- Accordion List -->
+            <div class="space-y-4">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:border-emerald-500/20 transition-all duration-300">
+                    <button onclick="toggleFaq(0)" class="w-full text-left px-6 py-5 flex items-center justify-between gap-4 group border-none bg-transparent cursor-pointer">
+                        <span class="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors text-sm sm:text-base font-display">
+                            What is Raghavloans DSA Partner Program?
+                        </span>
+                        <span id="faq-icon-0" class="p-1 rounded bg-slate-100 text-slate-500 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-transform duration-300">
+                            <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                        </span>
+                    </button>
+                    <div id="faq-content-0" class="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-150 bg-slate-50/50 hidden">
+                        This is a flagship national partnership franchise. You can register as an authorized direct selling agent (DSA) of Raghavloans and refer clients looking for personal, business, car, or property loans anywhere in India. You earn industry-leading percentage commissions on successfully disbursed loans.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:border-emerald-500/20 transition-all duration-300">
+                    <button onclick="toggleFaq(1)" class="w-full text-left px-6 py-5 flex items-center justify-between gap-4 group border-none bg-transparent cursor-pointer">
+                        <span class="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors text-sm sm:text-base font-display">
+                            What is the initial investment required to join Raghavloans?
+                        </span>
+                        <span id="faq-icon-1" class="p-1 rounded bg-slate-100 text-slate-500 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-transform duration-300">
+                            <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                        </span>
+                    </button>
+                    <div id="faq-content-1" class="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-150 bg-slate-50/50 hidden">
+                        Unlike traditional franchises, you can start your own Raghavloans DSA network with absolutely zero platform onboarding fees or hidden security charges. All we require is your dedication, basic financial documentation, and customer focus.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:border-emerald-500/20 transition-all duration-300">
+                    <button onclick="toggleFaq(2)" class="w-full text-left px-6 py-5 flex items-center justify-between gap-4 group border-none bg-transparent cursor-pointer">
+                        <span class="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors text-sm sm:text-base font-display">
+                            Which banks and NBFCs are listed in Raghavloans networks?
+                        </span>
+                        <span id="faq-icon-2" class="p-1 rounded bg-slate-100 text-slate-500 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-transform duration-300">
+                            <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                        </span>
+                    </button>
+                    <div id="faq-content-2" class="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-150 bg-slate-50/50 hidden">
+                        We are directly partnered with 50+ of India's top institutional lenders, including SBI, HDFC, ICICI, Axis, Kotak Mahindra, Bajaj Finserv, Tata Capital, Aditya Birla Finance, L&T Finance, and major RBI-registered micro-creditors.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:border-emerald-500/20 transition-all duration-300">
+                    <button onclick="toggleFaq(3)" class="w-full text-left px-6 py-5 flex items-center justify-between gap-4 group border-none bg-transparent cursor-pointer">
+                        <span class="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors text-sm sm:text-base font-display">
+                            What are the loan products offered in Raghavloans brand?
+                        </span>
+                        <span id="faq-icon-3" class="p-1 rounded bg-slate-100 text-slate-500 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-transform duration-300">
+                            <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                        </span>
+                    </button>
+                    <div id="faq-content-3" class="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-150 bg-slate-50/50 hidden">
+                        We provide high-ticket Business Loans (collateral-free), flexible Personal Loans for salaried & self-employed folks, high-valuation Loans Against Property (LAP), secure Home Loans, and swift Used Car Loans.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs hover:border-emerald-500/20 transition-all duration-300">
+                    <button onclick="toggleFaq(4)" class="w-full text-left px-6 py-5 flex items-center justify-between gap-4 group border-none bg-transparent cursor-pointer">
+                        <span class="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors text-sm sm:text-base font-display">
+                            How does the loan tracking and payout system work for agents?
+                        </span>
+                        <span id="faq-icon-4" class="p-1 rounded bg-slate-100 text-slate-500 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-transform duration-300">
+                            <i data-lucide="chevron-down" class="h-4 w-4"></i>
+                        </span>
+                    </button>
+                    <div id="faq-content-4" class="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-150 bg-slate-50/50 hidden">
+                        Once registered, you receive dedicated credentials to our live tracking panel. Every lead submitted is tracked with automated status gates. Commissions are generated instantly upon payout approval and paid into your registered bank account by the 10th of every calendar month.
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Real Reviews Sub-Card in High-Contrast Slate-900 with Partner Avatar -->
+            <div class="mt-16 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-xl flex flex-col md:flex-row items-center gap-6 justify-between relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl pointer-events-none"></div>
+                
+                <div class="space-y-3.5 text-center md:text-left">
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-emerald-400 uppercase bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full">
+                        Most Trusted Financial Player
+                    </span>
+                    <p class="text-xs sm:text-sm text-slate-300 max-w-lg leading-relaxed italic">
+                        "Signing as a Raghavloans direct agent changed my local agency. I submitted 12 business loan applications last month and disbursed over ₹85 Lakhs. Payout commission came straight into my account on the 9th with no deductions!"
+                    </p>
+                    
+                    <div class="flex items-center gap-3 justify-center md:justify-start pt-1">
+                        <div class="w-8 h-8 rounded-full overflow-hidden bg-slate-700 border border-slate-600 relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=200" 
+                                alt="Suresh Verma Headshot" 
+                                class="absolute inset-0 w-full h-full object-cover"
+                                referrerpolicy="no-referrer"
+                            />
+                        </div>
+                        <span class="block text-[10px] text-emerald-400 font-mono font-bold tracking-wider uppercase">
+                            ★ ★ ★ ★ ★ — Suresh Verma, Authorized DSA Partner (Ahmedabad)
+                        </span>
+                    </div>
+                </div>
+
+                <a href="#form-section" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3.5 rounded-lg text-xs tracking-wider uppercase flex-shrink-0 hover:no-underline transition-all shadow-md shadow-emerald-500/10 cursor-pointer border-none font-sans text-center">
+                    Sign Up Today
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Elegant charcoal footer to ground the design -->
+    <footer class="bg-slate-950 text-white border-t border-slate-900 pt-16 pb-8 text-sm leading-relaxed">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-slate-900">
+                
+                <!-- Column 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <div class="p-2 bg-emerald-500 rounded text-slate-950 font-bold">
+                            <i data-lucide="trending-up" class="h-5 w-5"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-white font-display">
+                            Raghav<span class="text-emerald-400">loans</span>
+                        </span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Authorized financial distributor. Empowering direct agents and clients nationwide with secure personal, business, and asset-backed loans. 100% transparency and on-time monthly payouts since induction.
+                    </p>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">Loan Products</h4>
+                    <ul class="space-y-2 text-xs text-slate-400 list-none p-0">
+                        <li><a href="#services" class="hover:text-emerald-400 hover:no-underline transition-colors">Personal Loan</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 hover:no-underline transition-colors">Business Loan (SME)</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 hover:no-underline transition-colors">Loan Against Property</a></li>
+                        <li><a href="#services" class="hover:text-emerald-400 hover:no-underline transition-colors">Car & Pre-owned Financing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">Partner Channel</h4>
+                    <ul class="space-y-2 text-xs text-slate-400 list-none p-0">
+                        <li><a href="#dsa-benefits" class="hover:text-emerald-400 hover:no-underline transition-colors">DSA Onboarding</a></li>
+                        <li><a href="#dsa-benefits" class="hover:text-emerald-400 hover:no-underline transition-colors">Sub-DSA Management</a></li>
+                        <li><a href="#calculators" class="hover:text-emerald-400 hover:no-underline transition-colors">Commission Estimator</a></li>
+                        <li><a href="#transparency" class="hover:text-emerald-400 hover:no-underline transition-colors">Payout Ledger</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">Support / Office</h4>
+                    <ul class="space-y-2.5 text-xs text-slate-400 list-none p-0">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="map-pin" class="h-4 w-4 text-emerald-400 flex-shrink-0 mt-0.5"></i>
+                            <span>Corporate Hub: Kasturba Gandhi Marg, Connaught Place, New Delhi-110001</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="h-4 w-4 text-emerald-400 flex-shrink-0"></i>
+                            <a href="mailto:support@raghavloans.com" class="hover:text-emerald-400 hover:no-underline transition-colors">support@raghavloans.com</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="h-4 w-4 text-emerald-400 flex-shrink-0"></i>
+                            <span>+91 11-45009800</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>© 2026 Raghavloans (Part of Raghav Finspire Pvt. Ltd). All rights reserved.</p>
+                <div class="flex gap-6">
+                    <span class="hover:text-slate-400 transition-colors cursor-pointer">Disclaimer & Terms</span>
+                    <span class="hover:text-slate-400 transition-colors cursor-pointer">Privacy Policy</span>
+                    <span class="hover:text-slate-400 transition-colors cursor-pointer font-bold text-emerald-500">PaisaPaid Copy Legacy Authorized</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic (Vanilla JavaScript) -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Drawer Toggle
+        function toggleMobileMenu() {
+            const panel = document.getElementById('mobile-nav-panel');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            
+            if (panel.classList.contains('hidden')) {
+                panel.classList.remove('hidden');
+                openIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            } else {
+                panel.classList.add('hidden');
+                openIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        }
+
+        // Intake Form Tab Switch
+        let currentTab = 'loan';
+        function setActiveFormTab(tab) {
+            currentTab = tab;
+            
+            const btnLoan = document.getElementById('btn-tab-loan');
+            const btnDsa = document.getElementById('btn-tab-dsa');
+            const underLoan = document.getElementById('underline-tab-loan');
+            const underDsa = document.getElementById('underline-tab-dsa');
+            
+            const formLoan = document.getElementById('loan-form');
+            const formDsa = document.getElementById('dsa-form');
+            
+            const successLoan = document.getElementById('loan-success-box');
+            const successDsa = document.getElementById('dsa-success-box');
+
+            if (tab === 'loan') {
+                // Switch styling
+                btnLoan.className = "flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-emerald-700 bg-white shadow-xs font-bold";
+                btnDsa.className = "flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-slate-500 hover:text-slate-800";
+                underLoan.classList.remove('hidden');
+                underDsa.classList.add('hidden');
+                
+                // Switch visibility (unless already submitted, in which case keep success slot active)
+                if (successLoan.classList.contains('hidden')) {
+                    formLoan.classList.remove('hidden');
+                } else {
+                    formLoan.classList.add('hidden');
+                }
+                formDsa.classList.add('hidden');
+                successDsa.classList.add('hidden');
+            } else {
+                // dsa tab
+                btnDsa.className = "flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-emerald-700 bg-white shadow-xs font-bold";
+                btnLoan.className = "flex-1 py-4 text-center font-bold text-sm relative transition-all duration-300 text-slate-500 hover:text-slate-800";
+                underDsa.classList.remove('hidden');
+                underLoan.classList.add('hidden');
+                
+                // Switch visibility
+                if (successDsa.classList.contains('hidden')) {
+                    formDsa.classList.remove('hidden');
+                } else {
+                    formDsa.classList.add('hidden');
+                }
+                formLoan.classList.add('hidden');
+                successLoan.classList.add('hidden');
+            }
+        }
+
+        // Intake Form Submissions
+        function handleLoanSubmit(event) {
+            event.preventDefault();
+            
+            const nameVal = document.getElementById('loan-name').value;
+            const phoneVal = document.getElementById('loan-phone').value;
+            const emailVal = document.getElementById('loan-email').value || 'N/A';
+            const cityVal = document.getElementById('loan-city').value;
+            const typeVal = document.getElementById('loan-type').value;
+
+            if (!nameVal || !phoneVal) {
+                alert("Please fill out your Name and Phone Number");
+                return;
+            }
+
+            // Bind success outputs
+            document.getElementById('res-loan-name').innerText = nameVal;
+            document.getElementById('res-loan-name-bold').innerText = nameVal;
+            document.getElementById('res-loan-phone').innerText = phoneVal;
+            document.getElementById('res-loan-city').innerText = cityVal;
+            document.getElementById('res-loan-type').innerText = typeVal;
+
+            // Transition DOM
+            document.getElementById('loan-form').classList.add('hidden');
+            document.getElementById('loan-success-box').classList.remove('hidden');
+        }
+
+        function handleDsaSubmit(event) {
+            event.preventDefault();
+            
+            const nameVal = document.getElementById('dsa-name').value;
+            const phoneVal = document.getElementById('dsa-phone').value;
+            const cityVal = document.getElementById('dsa-city').value;
+            const stateVal = document.getElementById('dsa-state').value;
+
+            if (!nameVal || !phoneVal) {
+                alert("Please fill out your Name and Phone Number");
+                return;
+            }
+
+            // Generate representative agent code
+            const stateCode = stateVal.substring(0, 2).toUpperCase();
+            const randCode = Math.floor(100000 + Math.random() * 900000);
+            const generatedId = `RL-DSA-${stateCode}-${randCode}`;
+
+            // Bind success outputs
+            document.getElementById('res-dsa-agent-id').innerText = generatedId;
+            document.getElementById('res-dsa-name').innerText = nameVal;
+            document.getElementById('res-dsa-name-bold').innerText = nameVal;
+            document.getElementById('res-dsa-phone').innerText = phoneVal;
+            document.getElementById('res-dsa-city-state').innerText = `${cityVal}, ${stateVal}`;
+
+            // Transition DOM
+            document.getElementById('dsa-form').classList.add('hidden');
+            document.getElementById('dsa-success-box').classList.remove('hidden');
+        }
+
+        // Reset both eligibility forms code
+        function resetForms() {
+            // Restore Loan Form State
+            document.getElementById('loan-form').reset();
+            document.getElementById('loan-form').classList.remove('hidden');
+            document.getElementById('loan-success-box').classList.add('hidden');
+
+            // Restore DSA Form State
+            document.getElementById('dsa-form').reset();
+            document.getElementById('dsa-form').classList.remove('hidden');
+            document.getElementById('dsa-success-box').classList.add('hidden');
+
+            // Reset tab pointers
+            setActiveFormTab(currentTab);
+        }
+
+        // Live EMI Calculator Estimations
+        function updateEmiCalculator() {
+            const amountSlider = document.getElementById('slide-calc-amount');
+            const rateSlider = document.getElementById('slide-calc-rate');
+            const tenureSlider = document.getElementById('slide-calc-tenure');
+
+            const principal = parseFloat(amountSlider.value);
+            const annualRate = parseFloat(rateSlider.value);
+            const tenureYears = parseInt(tenureSlider.value);
+
+            // Update range labels
+            document.getElementById('label-calc-amount').innerText = "₹" + principal.toLocaleString('en-IN');
+            document.getElementById('label-calc-rate').innerText = annualRate.toFixed(1) + "%";
+            document.getElementById('label-calc-tenure').innerText = tenureYears + " Years";
+
+            // Monthly compounding formula elements
+            const monthlyRate = annualRate / (12 * 100);
+            const totalMonths = tenureYears * 12;
+
+            let emi = 0;
+            let totalPayable = principal;
+            let totalInterest = 0;
+
+            if (monthlyRate === 0) {
+                emi = Math.round(principal / totalMonths);
+                totalInterest = 0;
+                totalPayable = principal;
+            } else {
+                emi = (principal * monthlyRate * Math.pow(1 + monthlyRate, totalMonths)) / (Math.pow(1 + monthlyRate, totalMonths) - 1);
+                emi = Math.round(emi);
+                totalPayable = Math.round(emi * totalMonths);
+                totalInterest = Math.round(totalPayable - principal);
+            }
+
+            // Write results
+            document.getElementById('out-monthly-emi').innerText = "₹" + emi.toLocaleString('en-IN');
+            document.getElementById('out-interest-cost').innerText = "₹" + totalInterest.toLocaleString('en-IN');
+            document.getElementById('out-total-payable').innerText = "₹" + totalPayable.toLocaleString('en-IN');
+        }
+
+        // Live DSA Commission Estimations
+        function updateDsaCalculator() {
+            const volumeSlider = document.getElementById('slide-dsa-volume');
+            const volume = parseFloat(volumeSlider.value);
+
+            // Update range label (expressed in dynamic Lakhs / Crores unit system)
+            let formattedVolume = "";
+            if (volume >= 10000000) {
+                formattedVolume = "₹" + (volume / 10000000).toFixed(2) + " Crores";
+            } else {
+                formattedVolume = "₹" + (volume / 100000).toFixed(1) + " Lakhs";
+            }
+            document.getElementById('label-dsa-volume').innerText = formattedVolume;
+
+            // Estimated earnings at fixed 2.8% benchmark rate
+            const earnings = Math.round(volume * 0.028);
+            document.getElementById('out-dsa-earnings').innerText = "₹" + earnings.toLocaleString('en-IN');
+        }
+
+        // Dynamic State FAQ Toggling Drawer Panel
+        let activeFaqNum = null;
+        function toggleFaq(index) {
+            // Collapse all folders except current index
+            for (let i = 0; i < 5; i++) {
+                const item = document.getElementById(`faq-content-${i}`);
+                const icon = document.getElementById(`faq-icon-${i}`);
+                
+                if (i === index) {
+                    if (item.classList.contains('hidden')) {
+                        item.classList.remove('hidden');
+                        icon.classList.add('rotate-180', 'text-emerald-700');
+                    } else {
+                        item.classList.add('hidden');
+                        icon.classList.remove('rotate-180', 'text-emerald-700');
+                    }
+                } else {
+                    item.classList.add('hidden');
+                    icon.classList.remove('rotate-180', 'text-emerald-700');
+                }
+            }
+        }
+
+        // Kick-start calculations load on window initiation
+        window.addEventListener('DOMContentLoaded', () => {
+            updateEmiCalculator();
+            updateDsaCalculator();
+        });
+    </script>
+</body>
+</html>
